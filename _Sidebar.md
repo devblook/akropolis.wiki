@@ -10,3 +10,8 @@
 [**Commands & Permissions**](https://github.com/devblook/akropolis/wiki/Commands-&-Permissions)
 - [Commands](https://github.com/devblook/akropolis/wiki/Commands-&-Permissions#commands)
 - [Permissions](https://github.com/devblook/akropolis/wiki/Commands-&-Permissions#permissions)
+
+[**Features**](https://github.com/devblook/akropolis/wiki/Features)
+- [Actions](https://github.com/devblook/akropolis/wiki/Features#actions)
+  - [What are actions?](https://github.com/devblook/akropolis/wiki/Features#what-are-actions)
+  - [Examples](https://github.com/devblook/akropolis/wiki/Features#examples)
