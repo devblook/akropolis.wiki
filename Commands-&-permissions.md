@@ -1,4 +1,4 @@
-### Commands
+## Commands
 
 `/akropolis info` - Displays information about the current config
 
@@ -26,7 +26,7 @@
 
 `/lockchat` - Lock/unlock global chat
 
-### Permissions 
+## Permissions 
 
 `akropolis.command.help` - For the plugin help command
 
