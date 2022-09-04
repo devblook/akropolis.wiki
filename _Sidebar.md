@@ -16,6 +16,8 @@
   - [What are actions?](https://github.com/devblook/akropolis/wiki/Features#what-are-actions)
   - [Examples](https://github.com/devblook/akropolis/wiki/Features#examples)
 
+***
+
 **Resources**
 
 - [Sounds names](https://jd.papermc.io/paper/1.19/org/bukkit/Sound.html)
