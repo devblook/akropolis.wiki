@@ -1,4 +1,4 @@
-> Originally made by ItsLewizz, forked by ZetaStormy. Maintained by [DevBlook Team](https://github.com/devblook).
+> Originally made by [ItsLewizz](https://github.com/ItsLewizzz), forked by [ZetaStormy](https://github.com/ZetaStormy). Maintained by [DevBlook Team](https://github.com/devblook).
 >
 > [**Source code**](https://github.com/devblook/akropolis) | [**Issues**](https://github.com/devblook/akropolis) | [**Wiki**](https://github.com/devblook/akropolis/wiki) | [**Modrinth**](https://modrinth.com/plugin/akropolis)
 >
