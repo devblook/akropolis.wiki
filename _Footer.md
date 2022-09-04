@@ -1,0 +1,5 @@
+![GitHub Repo stars](https://img.shields.io/github/stars/devblook/akropolis)
+![Modrinth](https://img.shields.io/modrinth/dt/TSZZyvNu)
+![GitHub commits since latest release (by SemVer including pre-releases)](https://img.shields.io/github/commits-since/devblook/akropolis/latest?include_prereleases) 
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/devblook/akropolis)
+![GitHub contributors](https://img.shields.io/github/contributors/devblook/akropolis)
