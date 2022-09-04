@@ -6,3 +6,7 @@
   - [Compile](https://github.com/devblook/akropolis/wiki#compile)
   - [Report bugs or request features](https://github.com/devblook/akropolis/wiki#report-bugs-or-request-features)
   - [Contribute](https://github.com/devblook/akropolis/wiki#contribute)
+
+[**Commands & Permissions**](https://github.com/devblook/akropolis/wiki/Commands-&-Permissions)
+- [Commands](https://github.com/devblook/akropolis/wiki/Commands-&-Permissions#commands)
+- [Permissions](https://github.com/devblook/akropolis/wiki/Commands-&-Permissions#permissions)
