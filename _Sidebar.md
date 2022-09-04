@@ -1,6 +1,6 @@
 ![Akropolis without background](https://user-images.githubusercontent.com/56933557/188295464-8a0c146c-9f74-492b-8d7d-63f2dce976bd.png)
 
-[### Home](https://github.com/devblook/akropolis/wiki/Home)
+### [Home](https://github.com/devblook/akropolis/wiki/Home)
 - [Quick guides](https://github.com/devblook/akropolis/wiki#quick-guides)
   - [Install](https://github.com/devblook/akropolis/wiki#install)
   - [Compile](https://github.com/devblook/akropolis/wiki#compile)
