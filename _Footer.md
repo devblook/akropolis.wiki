@@ -1,3 +1,7 @@
+[**Source code**](https://github.com/devblook/akropolis) | [**Issues**](https://github.com/devblook/akropolis) | [**Wiki**](https://github.com/devblook/akropolis/wiki) | [**Modrinth**](https://modrinth.com/plugin/akropolis)
+
+***
+
 ![GitHub Repo stars](https://img.shields.io/github/stars/devblook/akropolis)
 ![Modrinth](https://img.shields.io/modrinth/dt/TSZZyvNu)
 ![GitHub commits since latest release (by SemVer including pre-releases)](https://img.shields.io/github/commits-since/devblook/akropolis/latest?include_prereleases) 
