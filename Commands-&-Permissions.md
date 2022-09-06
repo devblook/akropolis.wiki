@@ -6,6 +6,8 @@
 
 `/akropolis holo` - Displays hologram commands
 
+`/akropolis open` - Open a custom menu
+
 `/vanish` - Toggle vanish mode
 
 `/fly` - Toggle flight mode
