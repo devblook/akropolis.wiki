@@ -15,6 +15,9 @@
 - [Actions](https://github.com/devblook/akropolis/wiki/Features#actions)
   - [What are actions?](https://github.com/devblook/akropolis/wiki/Features#what-are-actions)
   - [Examples](https://github.com/devblook/akropolis/wiki/Features#examples)
+- [Custom menus](https://github.com/devblook/akropolis/wiki/Features#custom-menus)
+  - [What are custom menus?](https://github.com/devblook/akropolis/wiki/Features#what-are-custom-menus)
+  - [Examples](https://github.com/devblook/akropolis/wiki/Features#examples-1)
 
 **Resources**
 
