@@ -4,25 +4,27 @@
 
 `/akropolis scoreboard` - Toggle the scoreboard
 
-`/akropolis holo` - Displays hologram commands
+`/akropolis holo [option]` - Displays hologram commands
 
-`/akropolis open` - Open a custom menu
+`/akropolis open <menu>` - Open a custom menu
 
 `/vanish` - Toggle vanish mode
 
-`/fly` - Toggle flight mode
+`/fly [player]` - Toggle flight mode
 
 `/setlobby` - Set the spawn location
 
 `/lobby` - Teleport to the spawn location
 
-`/gamemode <gamemode>` - Set your gamemode
+`/gamemode <gamemode> [player]` - Set your gamemode
 
-`/gmc` - Go into creative mode
+`/gmc [player]` - Go into creative mode
 
-`/gma` - Go into adventure mode
+`/gms [player]` - Go into survival mode
 
-`/gmsp` - Go into spectator mode
+`/gma [player]` - Go into adventure mode
+
+`/gmsp [player]` - Go into spectator mode
 
 `/clearchat` - Clear global chat
 
