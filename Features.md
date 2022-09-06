@@ -44,3 +44,13 @@ actions:
 actions:
   - "[MENU] serverselector"
 ```
+
+## Custom menus
+
+### What are custom menus?
+
+Custom menus are just chest inventories that you can customize through a file and the open it with the `/akropolis open <menu>` or with the `[MENU] <menu>` action. Custom menus are located in the `Akropolis/menus/` directory.
+
+### Examples
+
+The best example you can see about this feature, is the [serverselector.yml custom menu](https://github.com/devblook/akropolis/blob/main/src/main/resources/serverselector.yml) that comes by default with the plugin.
