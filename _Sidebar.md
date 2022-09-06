@@ -1,4 +1,4 @@
-![Akropolis banner](https://user-images.githubusercontent.com/56933557/188750972-9c8a4f4c-0f21-4168-ae12-4a752097d9e7.png)
+![Akropolis banner sin fondo](https://user-images.githubusercontent.com/56933557/188751461-f07e1d04-adfb-4173-bcd3-a60f4b5050b9.png)
 
 [**Home**](https://github.com/devblook/akropolis/wiki/Home)
 - [Quick guides](https://github.com/devblook/akropolis/wiki#quick-guides)
