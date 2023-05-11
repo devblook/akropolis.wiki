@@ -83,3 +83,5 @@
 `akropolis.block.place` - Allow placing blocks
 
 `akropolis.block.interact` -  Allow interacting with blocks
+
+`akropolis.chat.group.<group>` - Determines which chat format and cooldown time should be used
