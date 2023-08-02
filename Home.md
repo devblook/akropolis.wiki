@@ -10,7 +10,7 @@ The main difference between Akropolis and DeluxeHub is that Akropolis uses more 
 
 To use this plugin just a grab a binary from the [releases page](https://github.com/devblook/akropolis/releases)
 or [compile it](#compile) yourself and drop it into your `plugins/` directory. Take in mind that you will need to be
-running Paper 1.19+ so Akropolis can run properly. You can download Paper from [here](https://papermc.io/downloads).
+running the latest version of Paper (there could be a delay if there was a recent Minecraft update) so Akropolis can run properly. You can download Paper from [here](https://papermc.io/downloads).
 
 ### Compile
 
