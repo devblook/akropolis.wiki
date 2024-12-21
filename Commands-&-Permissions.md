@@ -4,6 +4,8 @@
 
 `/akropolis scoreboard` - Toggle the scoreboard
 
+`/akropolis hotbar` - Toggle the hotbar
+
 `/akropolis holo [option]` - Displays hologram commands
 
 `/akropolis open <menu>` - Open a custom menu
@@ -37,6 +39,8 @@
 `akropolis.command.reload` - Reload command
 
 `akropolis.command.scoreboard` - To toggle the scoreboard
+
+`akropolis.command.hotbar` - To toggle the hotbar
 
 `akropolis.command.openmenu` - To open a custom menu
 
