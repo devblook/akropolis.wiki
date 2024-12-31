@@ -24,3 +24,7 @@
 - [Sounds names](https://jd.papermc.io/paper/1.21.4/org/bukkit/Sound.html)
 - [Materials names](https://jd.papermc.io/paper/1.21.4/org/bukkit/Material.html)
 - [Default files](https://github.com/devblook/akropolis/tree/stable/src/main/resources)
+
+**Community Translations**
+
+- [Russian messages.yml](https://sourceb.in/zSYDGT0PnR) (viktor_korneplod842)
