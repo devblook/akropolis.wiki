@@ -53,4 +53,4 @@ Custom menus are just chest inventories that you can customize through a file an
 
 ### Examples
 
-The best example you can see about this feature, is the [serverselector.yml custom menu](https://github.com/devblook/akropolis/blob/main/src/main/resources/serverselector.yml) that comes by default with the plugin.
+The best example you can see about this feature, is the [serverselector.yml custom menu](https://github.com/devblook/akropolis/blob/stable/src/main/resources/serverselector.yml) that comes by default with the plugin.
