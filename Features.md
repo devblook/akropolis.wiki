@@ -130,7 +130,7 @@ The best example you can see about this feature, is the [serverselector.yml cust
 
 The song player plays songs located in your `music/` folder inside of Akropolis' directory. These songs must be in `.nbs` format, as we use the [NoteBlockAPI](modrinth.com/plugin/noteblockapi) to implement this feature (the plugin **MUST** be installed if you are going to use this feature).
 
-### How to setup?
+### Setup
 
 First you need to install the [NoteBlockAPI](modrinth.com/plugin/noteblockapi) plugin, then you need some songs to play. You can find songs in `.nbs` format across the internet or you can make them in your own (there are some videos in YouTube, I can't recommend any as I haven't tried), when I was testing the plugin I found [Note Block World](https://noteblock.world/) and the songs there worked great.
 
