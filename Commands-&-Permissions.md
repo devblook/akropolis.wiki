@@ -10,6 +10,10 @@
 
 `/akropolis open <menu>` - Open a custom menu
 
+`/akropolis sp skip` - Skips to the next song in the song player playlist
+
+`/akropolis sp setpos` - Sets the position of the `POSITION` song player
+
 `/vanish` - Toggle vanish mode
 
 `/fly [player]` - Toggle flight mode
@@ -45,6 +49,8 @@
 `akropolis.command.openmenu` - To open a custom menu
 
 `akropolis.command.holograms` - Manage holograms
+
+`akropolis.command.songplayer` - Manage song player
 
 `akropolis.command.gamemode` -  Change your own gamemode
 
