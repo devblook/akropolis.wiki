@@ -17,7 +17,11 @@
   - [Examples](https://github.com/devblook/akropolis/wiki/Features#examples)
 - [Custom menus](https://github.com/devblook/akropolis/wiki/Features#custom-menus)
   - [What are custom menus?](https://github.com/devblook/akropolis/wiki/Features#what-are-custom-menus)
+  - [How to build items](https://github.com/devblook/akropolis/wiki/Features#how-to-build-items)
   - [Examples](https://github.com/devblook/akropolis/wiki/Features#examples-1)
+- [Song player](https://github.com/devblook/akropolis/wiki/Features#song-player)
+  - [What is the song player?](https://github.com/devblook/akropolis/wiki/Features#what-is-the-song-player)
+  - [Setup](https://github.com/devblook/akropolis/wiki/Features#setup)
 
 **Resources**
 
