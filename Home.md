@@ -1,4 +1,4 @@
-Welcome to the Akropolis wiki! This wiki is a work in progress, so don't expect to see a lot here.
+Welcome to the Akropolis wiki!
 
 Akropolis is a modern Minecraft hub server solution that is based on DeluxeHub by ItsLewizz. It contains almost all of its features and configuration files are almost the same, so you can just drop your configuration into the plugin's directory, make a few modifications and use it.
 
