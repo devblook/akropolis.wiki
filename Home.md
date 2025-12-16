@@ -10,7 +10,7 @@ The main difference between Akropolis and DeluxeHub is that Akropolis uses more 
 
 To use this plugin just a grab a binary from the [releases page](https://github.com/devblook/akropolis/releases)
 or [compile it](#compile) yourself and drop it into your `plugins/` directory. Take in mind that you will need to be
-running the latest version of Paper (there could be a delay if there was a recent Minecraft update) so Akropolis can run properly. You can download Paper from [here](https://papermc.io/downloads).
+running the latest version of Paper (there could be a delay if there was a recent Minecraft update) so Akropolis can run properly. You can download Paper from [here](https://papermc.io/downloads/paper).
 
 ### Compile
 
@@ -42,3 +42,24 @@ or [click here to request a feature](https://github.com/devblook/akropolis/issue
 At the moment we don't have a lot of requirements to contribute, just make sure to clarify
 the features or fixes that you introduce in your pull request and try to follow the
 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
+
+## FAQ
+
+#### What is MiniMessage?
+
+> The MiniMessage format is a simple string representation of chat components, designed to be easy for end users to learn, and for developers to extend.
+
+This modern format allows us to include hovers, gradients and more inside Akropolis in a simple way, by replacing the legacy format that can be confusing for new Minecraft players and using intuitive tags that describe what they're doing. A pretty straightforward way to learn about this format is to [checkout the documentation](https://docs.papermc.io/adventure/minimessage/format/). There's also a previewer available if you want to test how your message will be seen beforehand: [MiniMessage Viewer](https://webui.advntr.dev/).
+
+#### Why is Akropolis ignoring my PAPI placeholder?
+
+To maintain consistency across the plugin, Akropolis parses PlaceholderAPI's placeholders inside a custom tag `<papi:placeholder>` where *placeholder* is your PAPI placeholder without `%`. A few examples can be seen below:
+
+- `%luckperms_prefix%` -> `<papi:luckperms_prefix>` (or `<luckperms_prefix>` if you use [MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders)!)
+- `%progress_bar_{bungee_survival}_c:&a■_p:&e■_r:&7■_l:10_m:100_fullbar:&aCompleted!%` -> `<papi:'progress_bar_{bungee_survival}_c:&a■_p:&e■_r:&7■_l:10_m:100_fullbar:&aCompleted!'>` (notice that we use quotes when a placeholder has special characters)
+
+#### What is MiniPlaceholders?
+
+[MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders) is an alternative to plugins like PlaceholderAPI, that supports MiniMessage natively, so there's no need to do any weird conversions internally when using this kind of placeholders. Also, they look a lot nicer than using the previously described PAPI tag. You can find more information about it by taking a look at [the MiniPlaceholders' documentation](https://miniplaceholders.github.io/docs/user-guide/User-Getting-Started)!
+
+
