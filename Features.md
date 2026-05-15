@@ -128,7 +128,7 @@ The best example you can see about this feature, is the [serverselector.yml cust
 
 ### What is the song player?
 
-The song player plays songs located in your `music/` folder inside of Akropolis' directory. These songs must be in `.nbs` format, as we use the [NoteBlockAPI](modrinth.com/plugin/noteblockapi) to implement this feature (the plugin **MUST** be installed if you are going to use this feature).
+The song player plays songs located in your `songs/` folder inside of Akropolis' directory. These songs must be in `.nbs` format, as we use the [NoteBlockAPI](modrinth.com/plugin/noteblockapi) to implement this feature (the plugin **MUST** be installed if you are going to use this feature).
 
 ### Setup
 
